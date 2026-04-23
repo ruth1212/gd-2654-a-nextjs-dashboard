@@ -108,7 +108,7 @@ export async function GET() {
       seedCustomers(sql),
       seedInvoices(sql),
       seedRevenue(sql),
-    ]);
+    ])
 
     return Response.json({ message: 'Database seeded successfully' });
   } catch (error) {
